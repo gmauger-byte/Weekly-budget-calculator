@@ -1,4 +1,4 @@
-def calculate_weekly_budget(monthly_income, monthly_expenses):
+def calculate_weekly_budget(monthly_income, disposable_income, monthly_expenses, savings_pct=0.0):
 
     """
     Calculates weekly budget based on monthly income and monthly expenses,
@@ -8,19 +8,19 @@ def calculate_weekly_budget(monthly_income, monthly_expenses):
         monthly_income (float): total monthly income
         monthly_expenses (float): total monthly expenses
         savings_percentage (float): percentage of income to save (5%, 10%, 15%, 20%, 25%)
-        disposable_income (float): income left after expenses
+        disposable_income (float): monthly income left after expenses
 
     Returns:
         float: weekly budget
     """
-def calculate_weekly_budget(monthly_income, monthly_expenses, savings_pct=0.0):
+def calculate_weekly_budget(monthly_income, disposable_income, monthly_expenses, savings_pct=0.0):
     """Calculate a recommended weekly budget.
 
     Args:
         monthly_income (float): income per month
         monthly_expenses (float): total monthly expenses
         savings_pct (float): fraction of monthly income to save (e.g. 0.10 for 10%)
-        disposable_income (float): income left after expenses
+        disposable_income (float): monthly income left after expenses
 
     Returns:
         float: available weekly budget after savings and expenses
@@ -39,7 +39,7 @@ if __name__ == '__main__':
             monthly_income = float(input("Enter your monthly income: ").strip())
             break
         except ValueError:
-            print("Please enter a valid number for weekly income.")
+            print("Please enter a valid number for monthly income.")
 
     while True:
         try:
