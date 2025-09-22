@@ -25,9 +25,10 @@ def calculate_weekly_budget(monthly_income, disposable_income, monthly_expenses,
     Returns:
         float: available weekly budget after savings and expenses
     """
-    savings_amount = savings_pct * disposable_income # calculate savings amount
+    savings_amount = savings_pct * disposable_income  # calculate savings amount
     disposable_income = monthly_income - monthly_expenses # calculate disposable income
-    weekly_budget = (disposable_income / 4) - savings_amount  # calculate weekly budget after savings
+    weekly_disposable = disposable_income / 4 # calculate weekly disposable income
+    weekly_budget = (weekly_disposable - savings_amount) / 4 # calculate weekly budget after savings
     return weekly_budget  # return weekly budget
 
 
